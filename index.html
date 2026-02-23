@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SmartApply | Apply Once</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+
+<header class="hero">
+  <nav class="nav">
+    <div class="logo">SmartApply</div>
+    <button class="btn-outline" onclick="openLogin()">Login</button>
+  </nav>
+
+  <div class="hero-content">
+    <h1>
+      Apply for Government Jobs.<br />
+      <span>Once.</span>
+    </h1>
+    <p>
+      Upload DPSA circulars, auto-match jobs, generate CVs and submit Z83s in minutes.
+    </p>
+    <button class="btn-primary" onclick="openLogin()">Get Started</button>
+  </div>
+</header>
+
+<section class="features">
+  <div class="card">📄 DPSA Circular Parsing</div>
+  <div class="card">🤖 AI Job Matching</div>
+  <div class="card">📝 Automated Z83 Forms</div>
+  <div class="card">✉️ One-Click Applications</div>
+</section>
+
+<section class="trust">
+  <p>Secure • POPIA-Aware • Built for South Africa 🇿🇦</p>
+</section>
+
+<footer class="footer">
+  © 2026 SmartApply. All rights reserved.
+</footer>
+
+<!-- Login Modal -->
+<div id="loginModal" class="modal">
+  <div class="modal-box">
+    <span class="close" onclick="closeLogin()">×</span>
+    <h3>Sign in to SmartApply</h3>
+
+    <div id="g_id_onload"
+      data-client_id="GOOGLE_CLIENT_ID_HERE"
+      data-callback="handleGoogleLogin"
+      data-ux_mode="popup">
+    </div>
+
+    <div class="g_id_signin"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
